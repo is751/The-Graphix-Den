@@ -1,0 +1,8 @@
+{
+  "name": "The Graphix Den – Creative Digital Agency",
+  "description": "The Graphix Den is a creative digital agency delivering branding, graphic design, website development, motion graphics, and digital marketing worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
